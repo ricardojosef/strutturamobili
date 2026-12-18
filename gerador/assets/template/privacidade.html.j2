@@ -1,0 +1,31 @@
+{%- set prof_nome = nome -%}
+<!DOCTYPE html>
+<html lang="pt-BR" {{ HTML_ATTRS | safe }}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade — {{ prof_nome }}</title>
+<meta name="robots" content="noindex">
+{% if FONTS_URL %}<link href="{{ FONTS_URL }}" rel="stylesheet">{% endif %}
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/marca.css">
+<style>.legal{max-width:760px;margin:0 auto;padding:120px var(--gutter) 80px}.legal h1{font-size:2.4rem;margin-bottom:1.5rem}.legal h2{font-size:1.2rem;margin:2rem 0 .6rem}.legal p,.legal li{color:var(--muted)}</style>
+</head>
+<body>
+<main class="legal">
+  <p><a href="index.html">← Voltar ao site</a></p>
+  <h1 class="title">Política de <em>privacidade</em></h1>
+  <p>Esta política explica como {{ prof_nome }} trata informações neste site, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).</p>
+  <h2>Quais dados coletamos</h2>
+  <p>Este site não possui cadastro nem armazena dados em servidor. Ao usar o formulário de agendamento, as informações digitadas (nome, telefone, ambiente e etapa da obra) são usadas apenas para montar uma mensagem que é aberta no seu aplicativo do WhatsApp. O envio só acontece se você confirmar a mensagem.</p>
+  <h2>Uso das informações</h2>
+  <p>As mensagens recebidas pelo WhatsApp são usadas exclusivamente para responder ao seu contato e preparar o seu orçamento. Não compartilhamos seus dados com terceiros para fins de marketing.</p>
+  <h2>Serviços de terceiros</h2>
+  <p>O site carrega fontes do Google Fonts e pode exibir mapas do Google Maps, que podem registrar dados técnicos de acesso (como endereço IP) conforme as políticas desses serviços. O WhatsApp é um serviço da Meta e segue a política de privacidade própria.</p>
+  <h2>Seus direitos</h2>
+  <p>Você pode pedir acesso, correção ou exclusão das suas informações a qualquer momento{% if email %} pelo e-mail <a href="mailto:{{ email }}">{{ email }}</a> ou{% endif %} pelo nosso WhatsApp.</p>
+  <p class="fineprint">Atualizada em {{ HOJE }}.</p>
+</main>
+</body>
+</html>

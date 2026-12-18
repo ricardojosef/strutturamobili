@@ -1,0 +1,280 @@
+{
+  "_comentario": "Briefing da Struttura Mobili. Fonte: @strutturamobili (coletado em 2026-12-18), ver briefing/fonte.md. Campos com _todo precisam de confirmação do cliente.",
+  "_todo": [
+    "whatsapp: número real (o perfil não expõe sem login) — hoje é um placeholder",
+    "endereço da fábrica / showroom e horários",
+    "e-mail de contato",
+    "domínio definitivo",
+    "regiões atendidas (só Fortaleza ou também região metropolitana?)",
+    "prazo médio de produção e formas de pagamento (para o FAQ)"
+  ],
+  "identidade": {
+    "modo": "light",
+    "hero": "overlay",
+    "cartoes": "contorno",
+    "destaque": "cor",
+    "eyebrow": "linha",
+    "raio": 2,
+    "botoes": "reto",
+    "peso_titulo": 300,
+    "titulo_tracking": "-.025em",
+    "titulos_maiusculos": false,
+    "marca_dagua": false,
+    "cores": {
+      "primaria": "#2b2a28",
+      "secundaria": "#b8915f",
+      "fundo": "#f4f2ee",
+      "texto": "#1f1e1c",
+      "escuro": "#1c150f"
+    },
+    "fontes": {
+      "titulo": "Outfit",
+      "texto": "Outfit",
+      "destaque": "Outfit",
+      "mono": "JetBrains Mono"
+    },
+    "logo": {
+      "principal": "img/logo.svg",
+      "claro": "img/logo-branco.svg",
+      "icone": "img/logo.svg",
+      "tom": "escuro",
+      "mostrar_nome": true,
+      "altura": 28
+    },
+    "fontes_arquivos": [],
+    "tokens": {}
+  },
+  "schema_tipo": "FurnitureStore",
+  "preloader": true,
+  "nome": "Struttura Mobili",
+  "nome_curto": "Struttura",
+  "marca": { "palavra": "STRUTTURA", "complemento": "MOBILI" },
+  "cidade": "Fortaleza, CE",
+  "dominio": "https://strutturamobili.com.br",
+  "instagram": "strutturamobili",
+  "whatsapp": "5585000000000",
+  "whatsapp_msg": "Olá, Struttura! Vim pelo site e gostaria de conversar sobre um projeto de móveis planejados.",
+  "wa_bolha": "Quer planejar um ambiente ou tirar uma dúvida? Fale com a nossa equipe pelo WhatsApp.",
+  "email": "",
+  "cta_header": "Orçamento",
+  "nav": [
+    { "id": "diferenciais", "texto": "Diferenciais" },
+    { "id": "sobre", "texto": "A Struttura" },
+    { "id": "ambientes", "texto": "Ambientes" },
+    { "id": "casacor", "texto": "CASACOR" },
+    { "id": "projetos", "texto": "Projetos" },
+    { "id": "duvidas", "texto": "Dúvidas" }
+  ],
+  "seo": {
+    "title": "Struttura Mobili | Móveis planejados em Fortaleza",
+    "description": "Marcenaria de móveis planejados em Fortaleza, com fábrica própria. Cozinhas, salas, quartos e projetos para arquitetos. Peça seu orçamento pelo WhatsApp.",
+    "og_image": "img/hero-wide.webp"
+  },
+  "hero": {
+    "kicker": "Móveis planejados · Fortaleza, CE",
+    "titulo": "Estrutura, precisão e",
+    "destaque": "propósito.",
+    "subtitulo": "Móveis planejados por milímetro, produzidos na nossa fábrica e acompanhados do desenho à montagem. Feitos para durar.",
+    "cta_primario": "Solicitar orçamento",
+    "cta_secundario": "Ver projetos",
+    "imagem": "img/hero-wide.webp",
+    "imagem_mobile": "img/hero-m.webp",
+    "alt": "Cristaleira circular de vidro canelado com luz embutida, planejado da Struttura na Casa Kai, CASACOR Ceará 2026",
+    "badges": [
+      { "titulo": "CASACOR Ceará", "texto": "2026 · Casa Kai" },
+      { "titulo": "Fábrica própria", "texto": "do corte à montagem" },
+      { "titulo": "+20 padrões", "texto": "no mostruário" }
+    ]
+  },
+  "beneficios": {
+    "eyebrow": "Diferenciais",
+    "titulo": "O que não se vê também é",
+    "destaque": "feito.",
+    "subtitulo": "Material, ferragem e precisão: é por dentro que um móvel prova a sua qualidade, ano após ano.",
+    "itens": [
+      { "icone": "factory", "titulo": "Fábrica própria", "texto": "Cada peça é cortada, fitada e conferida na nossa fábrica, por quem conhece o seu projeto." },
+      { "icone": "ruler", "titulo": "Precisão por milímetro", "texto": "Medir duas vezes, cortar uma. Frentes contínuas, encaixes alinhados e eletros no prumo dos módulos." },
+      { "icone": "layers", "titulo": "Qualidade por dentro", "texto": "Caixaria completa, ferragens selecionadas e fita de borda aplicada a 200 °C, para cada aresta resistir ao uso." },
+      { "icone": "pencil", "titulo": "Acompanhamento real", "texto": "Uma designer de interiores acompanha o seu pedido na fábrica. Você sabe quando e como o projeto chega." }
+    ]
+  },
+  "sobre": {
+    "eyebrow": "A Struttura",
+    "titulo": "Do galpão ao seu",
+    "destaque": "lar.",
+    "paragrafos": [
+      "A Struttura Mobili é uma marcenaria de móveis planejados em Fortaleza. Desenhamos, produzimos e montamos cada ambiente sob medida, da primeira conversa ao último ajuste.",
+      "Atendemos quem está montando a casa e também arquitetos e designers de interiores. Quando o projeto chega pronto, o nosso trabalho é executá-lo exatamente como foi pensado, respeitando a identidade de cada escritório.",
+      "No mostruário você vê e toca mais de 20 padrões de MDF (claros, madeirados, texturas, cores e tons escuros) antes de decidir."
+    ],
+    "imagem": "img/mostruario.webp",
+    "imagem_alt": "Mostruário de padrões de MDF organizado em nichos de madeira na Struttura Mobili",
+    "imagem_legenda": "A-03 / Mostruário",
+    "cta": "Conversar com a equipe"
+  },
+  "processo": {
+    "eyebrow": "Processo",
+    "titulo": "Planejamento é a",
+    "destaque": "base.",
+    "etapas": [
+      { "titulo": "Conversa", "texto": "Entendemos a sua rotina e o seu espaço, ou o briefing do seu arquiteto." },
+      { "titulo": "Projeto e materiais", "texto": "Módulos, ferragens e acabamentos definidos com os padrões do mostruário nas mãos." },
+      { "titulo": "Produção na fábrica", "texto": "Corte, bordas, montagem e conferência peça por peça. Tudo embalado com proteção." },
+      { "titulo": "Montagem e entrega", "texto": "Do projeto à montagem, cada medida executada para que tudo se encaixe." }
+    ]
+  },
+  "tratamentos": {
+    "eyebrow": "Ambientes",
+    "titulo": "Feito para a sua",
+    "destaque": "rotina.",
+    "cta": "Planejar meu ambiente",
+    "itens": [
+      {
+        "categoria": "Cozinhas",
+        "titulo": "Cozinhas planejadas",
+        "texto": "Torres com eletros embutidos no alinhamento dos módulos, ilhas sem puxador aparente e portas de vidro com luz interna.",
+        "tags": ["Torre quente", "Ilha", "Luz embutida"],
+        "imagem": "img/proj-cozinha-torre.webp",
+        "alt": "Torre de cozinha com micro-ondas embutido e portas de vidro iluminadas"
+      },
+      {
+        "categoria": "Salas",
+        "titulo": "Salas e painéis",
+        "texto": "Rack, painel ripado e iluminação desenhados juntos, como uma peça única do chão à parede.",
+        "tags": ["Painel ripado", "Rack", "Puxador cava"],
+        "imagem": "img/proj-sala-jantar.webp",
+        "alt": "Sala com painel ripado iluminado, estante de vidro e mesa de jantar"
+      },
+      {
+        "categoria": "Jantar",
+        "titulo": "Cristaleiras e peças autorais",
+        "texto": "Formas boleadas, vidro canelado e soluções que surpreendem, como o círculo que se abre em duas folhas.",
+        "tags": ["Vidro canelado", "Formas boleadas", "Sob medida"],
+        "imagem": "img/hero.webp",
+        "alt": "Cristaleira circular de vidro canelado com prateleiras iluminadas"
+      },
+      {
+        "categoria": "Quartos",
+        "titulo": "Roupeiros e quartos",
+        "texto": "Caixaria completa, prateleiras de encaixe, cabideiros em alumínio e gavetas sem puxador. Rack, criado-mudo e penteadeira na mesma linguagem.",
+        "tags": ["Roupeiro", "Cabideiro em alumínio", "Penteadeira"],
+        "imagem": "",
+        "icone": "door"
+      },
+      {
+        "categoria": "Trabalho",
+        "titulo": "Home office e estantes",
+        "texto": "Estantes, nichos e bancadas sob medida para trabalhar com conforto e organização.",
+        "tags": ["Estante", "Nichos", "Bancada"],
+        "imagem": "img/proj-sala-escritorio.webp",
+        "alt": "Ambiente com estante de madeira do piso ao teto e mesa de trabalho"
+      },
+      {
+        "categoria": "Banheiros",
+        "titulo": "Banheiros",
+        "texto": "Gabinetes em MDF resistente à umidade, gavetas alinhadas e espelho com marcenaria planejada.",
+        "tags": ["MDF RU", "Gabinete", "Espelho"],
+        "imagem": "",
+        "icone": "home"
+      }
+    ]
+  },
+  "casacor": {
+    "eyebrow": "CASACOR Ceará 2026",
+    "titulo": "Struttura na",
+    "destaque": "Casa Kai.",
+    "paragrafos": [
+      "Na nossa primeira CASACOR Ceará, executamos os planejados da Casa Kai, espaço assinado pelo arquiteto Afonso Tomoda.",
+      "A intenção era uma sala de jantar intimista, de meia-luz, feita para desacelerar. Dela vieram a cor crepúsculo, as formas fluidas, o círculo de vidro canelado e as prateleiras iluminadas.",
+      "Poucos percebem, mas o círculo abre: as duas folhas se afastam para os lados e revelam o que está guardado."
+    ],
+    "ficha": [
+      { "rotulo": "Espaço", "valor": "Casa Kai" },
+      { "rotulo": "Arquitetura", "valor": "Afonso Tomoda" },
+      { "rotulo": "Planejados", "valor": "Struttura Mobili" },
+      { "rotulo": "Edição", "valor": "CASACOR Ceará 2026" }
+    ],
+    "imagens": [
+      { "src": "img/detalhe-borda.webp", "alt": "Mão abrindo porta sem puxador aparente, com fita de LED na borda da prateleira" }
+    ],
+    "cta": "Quero um planejado assim"
+  },
+  "resultados": {
+    "eyebrow": "Projetos",
+    "titulo": "Quando a estrutura é boa, a execução fica como o",
+    "destaque": "planejado.",
+    "subtitulo": "Alguns ambientes entregues pela Struttura.",
+    "imagens": [
+      { "src": "img/proj-cozinha-ilha.webp", "legenda": "Cozinha com ilha e torre quente", "alt": "Cozinha clara com ilha sem puxadores, forno embutido e torre de eletros" },
+      { "src": "img/proj-sala-jantar.webp", "legenda": "Living com painel ripado iluminado", "alt": "Living integrado com painel ripado, estante de vidro e mesa de jantar" },
+      { "src": "img/proj-cozinha-madeira.webp", "legenda": "Cozinha e mesa em madeirado", "alt": "Cozinha integrada com armários em madeira e mesa com cadeiras de couro" },
+      { "src": "img/proj-jantar.webp", "legenda": "Sala de jantar com cristaleira", "alt": "Sala de jantar clara com cristaleira de vidro e nicho em madeira" },
+      { "src": "img/proj-cozinha-clara.webp", "legenda": "Aparador com cristaleira de vidro", "alt": "Aparador claro com cristaleira de vidro e nicho em madeira" },
+      { "src": "img/proj-sala-escritorio.webp", "legenda": "Estante e home office", "alt": "Estante de madeira do piso ao teto com mesa de trabalho" }
+    ]
+  },
+  "para_quem": {
+    "eyebrow": "Para quem",
+    "titulo": "Do seu jeito,",
+    "destaque": "no seu tempo.",
+    "subtitulo": "Planejados para quem não abre mão de ver o projeto virar móvel exatamente como foi pensado.",
+    "itens": [
+      { "titulo": "Quem está reformando ou recebendo as chaves. ", "texto": "Ambientes completos, pensados para a sua rotina." },
+      { "titulo": "Arquitetos e designers de interiores. ", "texto": "Execução fiel ao projeto, com suporte e acompanhamento em todas as etapas." },
+      { "titulo": "Quem quer escolher com segurança. ", "texto": "Materiais à vista no mostruário e acompanhamento do pedido na fábrica." }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Dúvidas",
+    "titulo": "Antes de fechar o seu",
+    "destaque": "planejado.",
+    "subtitulo": "Não encontrou a sua pergunta? Fale direto com a nossa equipe.",
+    "itens": [
+      { "p": "Vocês executam projetos de arquitetos?", "r": "Sim. Trabalhamos com arquitetos e designers de interiores e executamos os planejados como o projeto pede, respeitando a identidade e a metodologia de cada escritório." },
+      { "p": "Onde os móveis são produzidos?", "r": "Na nossa própria fábrica. O corte, a aplicação das bordas, a montagem e a conferência acontecem lá, e cada peça sai embalada com proteção para a montagem no local." },
+      { "p": "Que materiais vocês usam?", "r": "Trabalhamos com MDF em mais de 20 padrões no mostruário, inclusive MDF resistente à umidade para banheiros. Também combinamos vidro canelado, vidro bronze, metalon e iluminação embutida, conforme o projeto." },
+      { "p": "Posso ver os materiais antes de decidir?", "r": "Sim. Você escolhe a cor e o acabamento vendo e tocando as amostras. Em breve, também no nosso showroom de planejados." },
+      { "p": "Como peço um orçamento?", "r": "Chame no WhatsApp e conte qual ambiente quer planejar. Se tiver planta, medidas ou projeto de arquiteto, envie junto: isso agiliza o orçamento." }
+    ]
+  },
+  "local": {
+    "eyebrow": "Onde estamos",
+    "titulo": "Em Fortaleza, do galpão ao seu",
+    "destaque": "endereço.",
+    "subtitulo": "Showroom de planejados chegando em breve."
+  },
+  "locais": [
+    {
+      "rotulo": "Fábrica e atendimento",
+      "nome": "Struttura Mobili",
+      "bairro": "",
+      "endereco": "",
+      "cidade": "Fortaleza, Ceará",
+      "texto": "Atendimento com hora marcada pelo WhatsApp. Em breve, showroom de planejados.",
+      "horarios": "",
+      "maps_url": "",
+      "maps_embed": "",
+      "cta": "Marcar uma conversa"
+    }
+  ],
+  "agendamento": {
+    "eyebrow": "Orçamento",
+    "titulo": "Comece o seu projeto com uma",
+    "destaque": "conversa.",
+    "subtitulo": "Conte qual ambiente quer planejar. A mensagem abre no seu WhatsApp, pronta para enviar.",
+    "mensagem_intro": "Olá, Struttura! Vim pelo site e gostaria de um orçamento de móveis planejados.",
+    "interesses": ["Cozinha", "Sala / painel", "Quarto / roupeiro", "Banheiro", "Home office", "Casa completa", "Projeto de arquiteto", "Outro"],
+    "etapa_legenda": "Em que etapa você está?",
+    "periodos": ["Planejando", "Em obra", "Pronto para montar"],
+    "garantias": [
+      "Projeto, produção e montagem com a mesma equipe",
+      "Mais de 20 padrões de MDF no mostruário",
+      "Acompanhamento do pedido na fábrica"
+    ],
+    "imagem_fundo": ""
+  },
+  "rodape": {
+    "tagline": "Estrutura, precisão e propósito. Móveis planejados por milímetro, feitos para durar.",
+    "legal": "Imagens de projetos executados pela Struttura Mobili. Projeto de interiores da Casa Kai: Afonso Tomoda Arquitetura."
+  }
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://strutturamobili.com.br/sitemap.xml

@@ -1,0 +1,23 @@
+{
+  "noir": {
+    "_uso": "Sem identidade definida + profissional com feed escuro/moderno (estética, implantes, cirurgia plástica).",
+    "modo": "dark", "hero": "split", "cartoes": "glass", "destaque": "italico", "eyebrow": "icone",
+    "raio": 22, "botoes": "pilula", "peso_titulo": 600,
+    "cores": { "primaria": "#596f98", "secundaria": "#8ea2c8" },
+    "fontes": { "titulo": "Plus Jakarta Sans", "texto": "Plus Jakarta Sans", "destaque": "Cormorant Garamond", "script": "Pinyon Script" }
+  },
+  "classico": {
+    "_uso": "Sem identidade definida + especialidade que pede autoridade (ortopedia, cardiologia, cirurgia).",
+    "modo": "light", "hero": "overlay", "cartoes": "solido", "destaque": "italico", "eyebrow": "linha",
+    "raio": 18, "botoes": "pilula", "peso_titulo": 600,
+    "cores": { "primaria": "#042c63", "secundaria": "#b9a577", "fundo": "#ffffff" },
+    "fontes": { "titulo": "Playfair Display", "texto": "Inter", "destaque": "Playfair Display", "script": "Playfair Display" }
+  },
+  "acolhedor": {
+    "_uso": "Sem identidade definida + pediatria, DTM, gineco, psiquiatria, nutrologia.",
+    "modo": "light", "hero": "arco", "cartoes": "solido", "destaque": "italico", "eyebrow": "icone",
+    "raio": 28, "botoes": "pilula", "peso_titulo": 500,
+    "cores": { "primaria": "#b5654a", "secundaria": "#7d8f6e", "fundo": "#faf6f1" },
+    "fontes": { "titulo": "DM Sans", "texto": "DM Sans", "destaque": "Fraunces", "script": "Allura" }
+  }
+}

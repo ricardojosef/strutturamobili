@@ -1,0 +1,280 @@
+{
+  "_comentario": "Exemplo fictício. 'identidade' vem de extract_identity.py + sua leitura do Instagram/logo (references/identidade-visual.md). Seções opcionais: para_quem, depoimentos, resultados, preloader. Remova o bloco para esconder a seção.",
+  "identidade": {
+    "modo": "light",
+    "hero": "arco",
+    "cartoes": "solido",
+    "destaque": "italico",
+    "eyebrow": "icone",
+    "raio": 28,
+    "botoes": "pilula",
+    "peso_titulo": 500,
+    "titulos_maiusculos": false,
+    "marca_dagua": true,
+    "cores": {
+      "primaria": "#3f6b54",
+      "secundaria": "#e7816b",
+      "fundo": "#f4ede4"
+    },
+    "fontes": {
+      "titulo": "Fraunces",
+      "texto": "Nunito",
+      "destaque": "Fraunces",
+      "script": "Allura"
+    },
+    "logo": {
+      "principal": "img/logo.png",
+      "claro": "",
+      "icone": "img/favicon.png",
+      "tom": "colorido",
+      "mostrar_nome": false,
+      "altura": 44
+    },
+    "fontes_arquivos": [],
+    "tokens": {}
+  },
+  "profissao": "dentista",
+  "preloader": true,
+  "tratamento": "Dra.",
+  "nome": "Marina Albuquerque",
+  "nome_curto": "Marina",
+  "genero": "f",
+  "titulo_profissional": "Cirurgiã-Dentista",
+  "especialidade": "Dentística e Estética Dental",
+  "registro": "CRO-SP 00000",
+  "rqe": "",
+  "cidade": "Campinas · SP",
+  "dominio": "https://dramarinaalbuquerque.com.br",
+  "instagram": "dramarinaalbuquerque",
+  "whatsapp": "5519999999999",
+  "whatsapp_msg": "Olá, Dra. Marina! Vim pelo site e gostaria de agendar uma avaliação.",
+  "email": "contato@dramarinaalbuquerque.com.br",
+  "seo": {
+    "title": "Dra. Marina Albuquerque | Dentista em Campinas",
+    "description": "Limpeza, restaurações, clareamento e lentes em Campinas. Atendimento humanizado e plano de tratamento claro. Agende sua avaliação pelo WhatsApp."
+  },
+  "hero": {
+    "titulo": "Um novo olhar para o seu",
+    "destaque": "sorriso",
+    "subtitulo": "Limpeza, restaurações, clareamento e estética dental com calma, explicação clara e acompanhamento. Agende sua avaliação.",
+    "cta_primario": "Agendar minha avaliação",
+    "cta_secundario": "Conheça sua dentista",
+    "imagem": "img/hero.webp",
+    "imagem_mobile": "",
+    "badges": [
+      {
+        "titulo": "2016",
+        "texto": "formada em Odontologia"
+      },
+      {
+        "titulo": "Estética dental",
+        "texto": "especialização · 2019"
+      },
+      {
+        "titulo": "Agenda aberta",
+        "texto": "para novos pacientes",
+        "ponto": true
+      }
+    ]
+  },
+  "beneficios": {
+    "eyebrow": "Benefícios",
+    "titulo": "Por que cuidar do seu sorriso",
+    "destaque": "comigo",
+    "subtitulo": "Cada detalhe do atendimento foi pensado para você se sentir seguro, confortável e confiante do início ao fim.",
+    "itens": [
+      {
+        "icone": "heart",
+        "titulo": "Atendimento humanizado",
+        "texto": "Consultas sem pressa, com escuta atenta e explicação de cada etapa."
+      },
+      {
+        "icone": "clock",
+        "titulo": "Pontualidade real",
+        "texto": "Horários organizados para você não esperar na recepção."
+      },
+      {
+        "icone": "sparkle",
+        "titulo": "Estética natural",
+        "texto": "Planejamento que respeita o formato do seu rosto e a sua personalidade."
+      },
+      {
+        "icone": "calendar",
+        "titulo": "Acompanhamento contínuo",
+        "texto": "Retornos programados para cuidar do seu sorriso depois do tratamento."
+      }
+    ]
+  },
+  "sobre": {
+    "eyebrow": "Quem sou eu",
+    "titulo": "Prazer, sou a",
+    "destaque": "Marina",
+    "paragrafos": [
+      "Sou cirurgiã-dentista e acredito que um bom tratamento une técnica, tecnologia e, principalmente, um olhar atento para quem está na cadeira.",
+      "Meu compromisso é oferecer a cada paciente um plano individual, transparente e confortável, do primeiro contato ao acompanhamento."
+    ],
+    "imagem": "img/sobre.webp",
+    "assinatura": true,
+    "cta": "Quero ser atendido pela Dra. Marina",
+    "formacao": [
+      {
+        "ano": "2012",
+        "titulo": "Início na Odontologia",
+        "texto": "Graduação na PUC-Campinas."
+      },
+      {
+        "ano": "2016",
+        "titulo": "Formada",
+        "texto": "Cirurgiã-dentista, CRO-SP."
+      },
+      {
+        "ano": "2019",
+        "titulo": "Especialização",
+        "texto": "Dentística e estética dental."
+      },
+      {
+        "ano": "Hoje",
+        "titulo": "Consultório próprio",
+        "texto": "Atendimento particular em Campinas."
+      }
+    ]
+  },
+  "tratamentos": {
+    "eyebrow": "Tratamentos",
+    "titulo": "Como posso",
+    "destaque": "te ajudar",
+    "modo": "procedimento",
+    "itens": [
+      {
+        "categoria": "Periodontia",
+        "titulo": "Limpeza e raspagem",
+        "texto": "Remoção de tártaro e placa para gengivas saudáveis e hálito fresco.",
+        "tags": [
+          "Prevenção",
+          "A cada 6 meses",
+          "Sem pressa"
+        ],
+        "imagem": "",
+        "icone": "tooth"
+      },
+      {
+        "categoria": "Dentística",
+        "titulo": "Restaurações",
+        "texto": "Recuperação de dentes com cárie ou fraturas usando resina da cor do dente.",
+        "tags": [
+          "Resina",
+          "Natural",
+          "Sessão única"
+        ],
+        "imagem": "",
+        "icone": "shield"
+      },
+      {
+        "categoria": "Endodontia",
+        "titulo": "Tratamento de canal",
+        "texto": "Tratamento da polpa do dente com anestesia e acompanhamento.",
+        "tags": [
+          "Anestesia",
+          "Conforto",
+          "Retorno"
+        ],
+        "imagem": "",
+        "icone": "stethoscope"
+      },
+      {
+        "categoria": "Estética",
+        "titulo": "Clareamento",
+        "texto": "Clareamento de consultório ou caseiro supervisionado, conforme o seu caso.",
+        "tags": [
+          "Consultório",
+          "Caseiro",
+          "Supervisionado"
+        ],
+        "imagem": "",
+        "icone": "sparkle"
+      }
+    ]
+  },
+  "para_quem": {
+    "eyebrow": "Para quem é",
+    "titulo": "Este atendimento é para",
+    "destaque": "você que…",
+    "itens": [
+      "Quer voltar ao dentista sem medo e sem pressa",
+      "Precisa de um plano de tratamento claro, com etapas e valores por escrito",
+      "Busca estética com aparência natural"
+    ]
+  },
+  "depoimentos": {
+    "eyebrow": "Depoimentos",
+    "titulo": "O que dizem os",
+    "destaque": "pacientes",
+    "link_avaliacoes": "https://g.page/r/EXEMPLO/review",
+    "itens": []
+  },
+  "faq": {
+    "eyebrow": "Dúvidas",
+    "titulo": "Ficou alguma",
+    "destaque": "dúvida?",
+    "itens": [
+      {
+        "p": "Como é a primeira consulta?",
+        "r": "Avaliação completa, conversa sobre suas queixas e, se necessário, radiografias. Você sai com um plano de tratamento explicado."
+      },
+      {
+        "p": "Atende convênio?",
+        "r": "O atendimento é particular. Emitimos recibo para você solicitar reembolso ao seu plano."
+      },
+      {
+        "p": "Quais as formas de pagamento?",
+        "r": "Pix, débito e cartão de crédito."
+      },
+      {
+        "p": "Tratamento de canal dói?",
+        "r": "O procedimento é feito com anestesia. Pode haver sensibilidade nos dias seguintes, que orientamos como controlar."
+      }
+    ]
+  },
+  "locais": [
+    {
+      "nome": "Consultório Cambuí",
+      "bairro": "Cambuí",
+      "endereco": "Rua Exemplo, 123 — sala 45",
+      "cidade": "Campinas — SP, 13000-000",
+      "horarios": "Seg a sex, 8h às 19h",
+      "maps_url": "https://maps.google.com/?q=Rua+Exemplo+123+Campinas",
+      "maps_embed": "https://www.google.com/maps?q=Rua+Exemplo+123+Campinas&output=embed",
+      "imagem": ""
+    }
+  ],
+  "agendamento": {
+    "eyebrow": "Agendamento",
+    "titulo": "Seu novo sorriso começa com uma",
+    "destaque": "conversa",
+    "subtitulo": "Preencha e continue pelo WhatsApp.",
+    "interesses": [
+      "Avaliação geral",
+      "Limpeza",
+      "Restauração",
+      "Canal",
+      "Clareamento",
+      "Dor / urgência",
+      "Outro"
+    ],
+    "periodos": [
+      "Manhã",
+      "Tarde",
+      "Noite"
+    ],
+    "garantias": [
+      "Resposta em até 1 dia útil",
+      "Avaliação completa e plano personalizado",
+      "Horários flexíveis"
+    ],
+    "imagem_fundo": ""
+  },
+  "rodape": {
+    "tagline": "Odontologia com calma, clareza e cuidado.",
+    "diretor_tecnico": ""
+  }
+}

@@ -1,0 +1,358 @@
+{%- set prof_nome = nome -%}
+{%- macro icon(name, cls="ico") -%}
+<svg class="{{ cls }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ ICONS.get(name, ICONS["sparkle"]) | safe }}</svg>
+{%- endmacro -%}
+{%- macro title(t, d, tag="h2", after="") -%}
+<{{ tag }} class="title">{{ t }} <em>{{ d }}</em>{{ after }}</{{ tag }}>
+{%- endmacro -%}
+{%- macro brand_inner() -%}
+<img class="brand__logo logo-on-light {{ LOGO.on_light.cls }}" src="{{ LOGO.on_light.src }}" alt="" aria-hidden="true">
+<img class="brand__logo logo-on-dark {{ LOGO.on_dark.cls }}" src="{{ LOGO.on_dark.src }}" alt="" aria-hidden="true">
+<span class="brand__word"><strong>{{ marca.palavra }}</strong><small>{{ marca.complemento }}</small></span>
+{%- endmacro -%}
+{%- macro eyebrow(num, text) -%}
+<p class="eyebrow">{% if num %}<span class="eyebrow__num">{{ num }}</span><span class="eyebrow__sep">/</span>{% endif %}<span>{{ text }}</span></p>
+{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="pt-BR" {{ HTML_ATTRS | safe }}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ seo.title }}</title>
+<meta name="description" content="{{ seo.description }}">
+<meta name="theme-color" content="{{ TOKENS['hero-dark'] }}">
+{% if dominio %}<link rel="canonical" href="{{ dominio }}/">{% endif %}
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="{{ seo.title }}">
+<meta property="og:description" content="{{ seo.description }}">
+{% if dominio %}<meta property="og:url" content="{{ dominio }}/">
+<meta property="og:image" content="{{ dominio }}/{{ seo.og_image or hero.imagem }}">{% endif %}
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{ LOGO.icone }}" type="image/svg+xml">
+{% if FONTS_URL %}<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="{{ FONTS_URL }}" rel="stylesheet">{% endif %}
+<link rel="preload" as="image" href="{{ hero.imagem_mobile }}" media="(max-width: 900px)">
+<link rel="preload" as="image" href="{{ hero.imagem }}" media="(min-width: 901px)">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/marca.css">
+<script type="application/ld+json">{{ JSONLD | safe }}</script>
+</head>
+<body>
+{% if preloader %}
+<div class="preloader" aria-hidden="true">
+  <div class="preloader__mark"><img src="{{ LOGO.icone_ou_logo_dark }}" alt=""></div>
+  <span class="preloader__name">{{ marca.palavra }} {{ marca.complemento }}</span>
+  <span class="preloader__count">0%</span>
+</div>
+{% endif %}
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="#inicio" class="brand" aria-label="{{ prof_nome }} — início">{{ brand_inner() }}</a>
+    <nav class="nav" aria-label="Seções">
+      {% for n in nav %}<a href="#{{ n.id }}">{{ n.texto }}</a>{% endfor %}
+    </nav>
+    <a href="#contato" class="btn btn--sm btn--primary header__cta">{{ cta_header or "Orçamento" }}</a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero__media">
+    <picture>
+      <source media="(max-width: 900px)" srcset="{{ hero.imagem_mobile }}">
+      <img src="{{ hero.imagem }}" alt="{{ hero.alt }}" fetchpriority="high">
+    </picture>
+  </div>
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <p class="hero__kicker">{{ hero.kicker }}</p>
+      {{ title(hero.titulo, hero.destaque, "h1") }}
+      <p class="hero__sub">{{ hero.subtitulo }}</p>
+      <div class="hero__ctas">
+        <a href="#contato" class="btn btn--primary">{{ hero.cta_primario }} {{ icon("arrow") }}</a>
+        <a href="#projetos" class="btn btn--ghost">{{ hero.cta_secundario }}</a>
+      </div>
+    </div>
+    {% if hero.badges %}
+    <ul class="hero__badges">
+      {% for b in hero.badges %}
+      <li class="badge"><strong>{{ b.titulo }}</strong><span>{{ b.texto }}</span></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+  <a href="#diferenciais" class="scroll-cue" aria-label="Rolar">Deslize<span></span></a>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section class="section" id="diferenciais">
+  <div class="container">
+    <header class="section__head split" data-reveal>
+      <div>
+        {{ eyebrow("01", beneficios.eyebrow) }}
+        {{ title(beneficios.titulo, beneficios.destaque) }}
+      </div>
+      {% if beneficios.subtitulo %}<p class="lead">{{ beneficios.subtitulo }}</p>{% endif %}
+    </header>
+    <div class="grid grid--benefits">
+      {% for b in beneficios.itens %}
+      <article class="card" data-reveal style="--d: {{ loop.index0 * 80 }}ms">
+        <span class="card__icon">{{ icon(b.icone) }}</span>
+        <span class="card__num">{{ "%02d" | format(loop.index) }}</span>
+        <h3>{{ b.titulo }}</h3>
+        <p>{{ b.texto }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE + PROCESSO -->
+<section class="section section--alt" id="sobre">
+  <div class="container about">
+    <figure class="about__photo" data-reveal>
+      <img src="{{ sobre.imagem }}" alt="{{ sobre.imagem_alt }}" loading="lazy">
+      {% if sobre.imagem_legenda %}<figcaption class="about__cap">{{ sobre.imagem_legenda }}</figcaption>{% endif %}
+    </figure>
+    <div class="about__text" data-reveal>
+      {{ eyebrow("02", sobre.eyebrow) }}
+      {{ title(sobre.titulo, sobre.destaque) }}
+      {% for p in sobre.paragrafos %}<p>{{ p }}</p>{% endfor %}
+      <a href="#contato" class="btn btn--primary">{{ sobre.cta }}</a>
+    </div>
+  </div>
+  {% if processo %}
+  <div class="container" id="processo">
+    <header class="process__head" data-reveal>
+      {{ eyebrow("", processo.eyebrow) }}
+      {{ title(processo.titulo, processo.destaque, "h3") }}
+    </header>
+    <ol class="timeline" data-reveal>
+      {% for f in processo.etapas %}
+      <li><span class="timeline__year">{{ "%02d" | format(loop.index) }}</span><strong>{{ f.titulo }}</strong><p>{{ f.texto }}</p></li>
+      {% endfor %}
+    </ol>
+  </div>
+  {% endif %}
+</section>
+
+<!-- AMBIENTES -->
+<section class="section" id="ambientes">
+  <div class="container">
+    <header class="section__head split" data-reveal>
+      <div>
+        {{ eyebrow("03", tratamentos.eyebrow) }}
+        {{ title(tratamentos.titulo, tratamentos.destaque) }}
+      </div>
+      <div class="carousel__ctrl">
+        <span class="carousel__count"><b>01</b>/ {{ "%02d" | format(tratamentos.itens | length) }}</span>
+        <button class="round" data-dir="-1" aria-label="Anterior">{{ icon("arrow", "ico flip") }}</button>
+        <button class="round" data-dir="1" aria-label="Próximo">{{ icon("arrow") }}</button>
+      </div>
+    </header>
+  </div>
+  <div class="carousel" tabindex="0" aria-label="Ambientes que planejamos">
+    {% for t in tratamentos.itens %}
+    <article class="tcard">
+      <div class="tcard__media{% if not t.imagem %} tcard__media--icon{% endif %}">
+        {% if t.imagem %}<img src="{{ t.imagem }}" alt="{{ t.alt or t.titulo }}" loading="lazy">{% else %}{{ icon(t.icone or "sparkle") }}{% endif %}
+        <span class="tcard__num">{{ "%02d" | format(loop.index) }}</span>
+      </div>
+      <div class="tcard__body">
+        {% if t.categoria %}<span class="tcard__cat">{{ t.categoria }}</span>{% endif %}
+        <h3>{{ t.titulo }}</h3>
+        {% if t.texto %}<p>{{ t.texto }}</p>{% endif %}
+        {% if t.tags %}<ul class="tags">{% for tg in t.tags %}<li>{{ tg }}</li>{% endfor %}</ul>{% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <div class="container center"><a href="#contato" class="btn btn--ghost" data-reveal>{{ tratamentos.cta or "Planejar meu ambiente" }}</a></div>
+</section>
+
+{% if casacor %}
+<!-- CASACOR -->
+<section class="feature" id="casacor">
+  <div class="feature__media">
+    {% for im in casacor.imagens %}<img src="{{ im.src }}" alt="{{ im.alt }}" loading="lazy">{% endfor %}
+  </div>
+  <div class="container feature__inner">
+    <div class="feature__text" data-reveal>
+      {{ eyebrow("04", casacor.eyebrow) }}
+      {{ title(casacor.titulo, casacor.destaque) }}
+      {% for p in casacor.paragrafos %}<p>{{ p }}</p>{% endfor %}
+      {% if casacor.ficha %}
+      <dl class="feature__spec">
+        {% for f in casacor.ficha %}<div><dt>{{ f.rotulo }}</dt><dd>{{ f.valor }}</dd></div>{% endfor %}
+      </dl>
+      {% endif %}
+      <a href="{{ WA_LINK }}" target="_blank" rel="noopener" class="btn btn--primary">{{ casacor.cta }} {{ icon("arrow") }}</a>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if resultados %}
+<!-- PROJETOS -->
+<section class="section" id="projetos">
+  <div class="container">
+    <header class="section__head split" data-reveal>
+      <div>
+        {{ eyebrow("05", resultados.eyebrow) }}
+        {{ title(resultados.titulo, resultados.destaque) }}
+      </div>
+      {% if resultados.subtitulo %}<p class="lead">{{ resultados.subtitulo }}</p>{% endif %}
+    </header>
+    <div class="gallery">
+      {% for im in resultados.imagens %}
+      <figure class="gallery__item gallery__item--{{ loop.index }}" data-reveal style="--d: {{ (loop.index0 % 3) * 80 }}ms">
+        <img src="{{ im.src }}" alt="{{ im.alt or im.legenda }}" loading="lazy">
+        <figcaption><span>{{ "%02d" | format(loop.index) }}</span>{{ im.legenda }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    <div class="center gallery__cta" data-reveal>
+      <a class="btn btn--ghost" href="https://instagram.com/{{ instagram }}" target="_blank" rel="noopener">Ver mais no Instagram {{ icon("arrow") }}</a>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if para_quem %}
+<!-- PARA QUEM -->
+<section class="section section--alt" id="para-quem">
+  <div class="container forwho">
+    <header data-reveal>
+      {{ eyebrow("06", para_quem.eyebrow) }}
+      {{ title(para_quem.titulo, para_quem.destaque) }}
+      {% if para_quem.subtitulo %}<p class="lead">{{ para_quem.subtitulo }}</p>{% endif %}
+    </header>
+    <ul class="checklist" data-reveal>
+      {% for i in para_quem.itens %}<li>{{ icon("check") }}<span><strong>{{ i.titulo }}</strong>{{ i.texto }}</span></li>{% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+
+<!-- FAQ -->
+<section class="section" id="duvidas">
+  <div class="container faq">
+    <header data-reveal>
+      {{ eyebrow("07", faq.eyebrow) }}
+      {{ title(faq.titulo, faq.destaque) }}
+      <p class="lead">{{ faq.subtitulo }}</p>
+      <a class="btn btn--ghost" href="{{ WA_LINK }}" target="_blank" rel="noopener">{{ icon("chat") }} Perguntar no WhatsApp</a>
+    </header>
+    <div class="faq__list" data-reveal>
+      {% for q in faq.itens %}
+      <details class="faq__item"{% if loop.first %} open{% endif %}>
+        <summary>{{ q.p }}<span class="faq__plus" aria-hidden="true"></span></summary>
+        <p>{{ q.r }}</p>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ONDE ESTAMOS -->
+<section class="section section--alt" id="local">
+  <div class="container">
+    <header class="section__head split" data-reveal>
+      <div>
+        {{ eyebrow("08", local.eyebrow) }}
+        {{ title(local.titulo, local.destaque) }}
+      </div>
+      {% if local.subtitulo %}<p class="lead">{{ local.subtitulo }}</p>{% endif %}
+    </header>
+    <div class="locations locations--{{ locais | length }}">
+      {% for l in locais %}
+      <article class="location card" data-reveal>
+        {% if l.maps_embed %}<div class="location__map"><iframe src="{{ l.maps_embed }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa — {{ l.nome }}"></iframe></div>{% endif %}
+        <div class="location__body">
+          {% if l.rotulo %}<span class="tcard__cat">{{ l.rotulo }}</span>{% endif %}
+          <h3>{{ l.nome }}</h3>
+          <p>{% if l.endereco %}{{ l.endereco }}<br>{% endif %}{{ l.cidade }}</p>
+          {% if l.texto %}<p class="muted">{{ l.texto }}</p>{% endif %}
+          {% if l.horarios %}<p class="muted">{{ icon("clock") }} {{ l.horarios }}</p>{% endif %}
+          <div class="location__ctas">
+            <a class="btn btn--primary btn--sm" target="_blank" rel="noopener" href="{{ wa_link(l.bairro) }}">{{ l.cta or "Falar com a equipe" }}</a>
+            {% if l.maps_url %}<a class="btn btn--ghost btn--sm" target="_blank" rel="noopener" href="{{ l.maps_url }}">Como chegar</a>{% endif %}
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ORÇAMENTO -->
+<section class="section cta" id="contato"{% if agendamento.imagem_fundo %} style="--cta-bg: url('../{{ agendamento.imagem_fundo }}')"{% endif %}>
+  <div class="container cta__inner">
+    <div class="cta__text" data-reveal>
+      {{ eyebrow("09", agendamento.eyebrow) }}
+      {{ title(agendamento.titulo, agendamento.destaque) }}
+      {% if agendamento.subtitulo %}<p class="lead">{{ agendamento.subtitulo }}</p>{% endif %}
+      <ul class="checklist checklist--sm">
+        {% for g in agendamento.garantias %}<li>{{ icon("check") }}<span>{{ g }}</span></li>{% endfor %}
+      </ul>
+    </div>
+    <form class="form" data-wa="{{ whatsapp }}" data-prof="{{ nome_curto or nome }}" data-intro="{{ agendamento.mensagem_intro }}" data-reveal>
+      <label>Seu nome<input name="nome" required autocomplete="name" placeholder="Como podemos te chamar?"></label>
+      <label>WhatsApp<input name="tel" type="tel" required autocomplete="tel" placeholder="(85) 00000-0000"></label>
+      <label>Ambiente
+        <select name="interesse">{% for i in agendamento.interesses %}<option>{{ i }}</option>{% endfor %}</select>
+      </label>
+      <fieldset class="periods"><legend>{{ agendamento.etapa_legenda }}</legend>
+        {% for p in agendamento.periodos %}<label class="chip"><input type="radio" name="periodo" value="{{ p }}"{% if loop.first %} checked{% endif %}><span>{{ p }}</span></label>{% endfor %}
+      </fieldset>
+      <button class="btn btn--primary btn--block" type="submit">{{ icon("chat") }} Enviar pelo WhatsApp</button>
+      <p class="fineprint">Seus dados não ficam salvos neste site: a mensagem abre no seu WhatsApp e só é enviada quando você confirmar. <a href="politica-de-privacidade.html">Privacidade</a>.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a href="#inicio" class="brand" aria-label="{{ prof_nome }}">{{ brand_inner() }}</a>
+      {% if rodape and rodape.tagline %}<p class="muted footer__tag">{{ rodape.tagline }}</p>{% endif %}
+    </div>
+    <div>
+      <h4>Navegação</h4>
+      {% for n in nav %}<a href="#{{ n.id }}">{{ n.texto }}</a>{% endfor %}
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <a href="{{ WA_LINK }}" target="_blank" rel="noopener">WhatsApp</a>
+      {% if email %}<a href="mailto:{{ email }}">{{ email }}</a>{% endif %}
+      {% if instagram %}<a href="https://instagram.com/{{ instagram }}" target="_blank" rel="noopener">@{{ instagram }}</a>{% endif %}
+      {% for l in locais %}<span class="muted">{% if l.endereco %}{{ l.endereco }} — {% endif %}{{ l.cidade }}</span>{% endfor %}
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    {% if rodape and rodape.legal %}<p>{{ rodape.legal }}</p>{% endif %}
+    <p>© <span data-year></span> {{ prof_nome }}. Todos os direitos reservados. · <a href="politica-de-privacidade.html">Política de privacidade</a> · <a href="#inicio">Voltar ao topo ↑</a></p>
+  </div>
+</footer>
+
+<div class="wa-float">
+  <div class="wa-float__bubble" hidden>
+    <button class="wa-float__close" aria-label="Fechar">×</button>
+    <strong>Olá!</strong>
+    <p>{{ wa_bolha }}</p>
+  </div>
+  <a class="wa-float__btn" href="{{ WA_LINK }}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">{{ WA_SVG | safe }}</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

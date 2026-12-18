@@ -1,0 +1,19 @@
+{
+  "modo": "light",
+  "cores": {
+    "primaria": "#5a361e",
+    "secundaria": "#412614",
+    "fundo": "#f6f6f4"
+  },
+  "hero": "arco",
+  "cartoes": "solido",
+  "destaque": "italico",
+  "eyebrow": "icone",
+  "raio": 20,
+  "botoes": "pilula",
+  "fontes": {
+    "titulo": "TODO",
+    "texto": "TODO",
+    "destaque": "TODO"
+  }
+}

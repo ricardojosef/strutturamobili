@@ -1,0 +1,36 @@
+/* Gerado por build.py a partir de briefing.identidade — não edite à mão. */
+:root {
+  --bg: #f4f2ee;
+  --bg-2: #eeebe5;
+  --bg-3: #e7e2da;
+  --text: #1f1e1c;
+  --muted: #5f5e5b;
+  --faint: #8c8986;
+  --line: #dad9d5;
+  --accent: #2b2a28;
+  --on-accent: #ffffff;
+  --accent-2: #ac824c;
+  --emphasis: #a97f4b;
+  --emphasis-on-dark: #b8915f;
+  --hero-btn: #b8915f;
+  --on-hero-btn: #1a1a19;
+  --icon-fg: #a97f4b;
+  --icon-bg: #dcdad6;
+  --hero-dark: #1c150f;
+  --hero-dark-rgb: 28, 21, 15;
+  --surface: transparent;
+  --surface-border: #c9c8c4;
+  --blur: 0px;
+  --shadow: none;
+  --radius: 2px;
+  --radius-sm: 4px;
+  --btn-radius: 2px;
+  --font-title: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-text: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-emphasis: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-script: "Pinyon Script", cursive;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --title-weight: 300;
+  --title-case: none;
+  --title-tracking: -.025em;
+}
